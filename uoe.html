@@ -1,0 +1,195 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="css-files/tailwind-css/output-uoe.css" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/1131adea87.js" crossorigin="anonymous"></script>
+</head>
+<body class="h-screen mainpal">
+  <!-- Top Bar -->
+  <div class="fixed top-0 right-0 left-0 py-[12px] z-10 cards">
+    <div class="flex flex-col gap-5 items-center justify-around">
+      <!-- <div>neviem</div> -->
+      <div class="progressContainer" id="progressContainer">
+        <div class="progressFill" id="progressFill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="fixed bottom-0 right-0 left-0 bg-black py-[12px] z-10 cards">
+    <div class="flex items-center justify-evenly gap-0" id="textFlex">
+      <div><button onclick="submit()" id="submitBtn" class="text-lg buttons" style="padding: 0px 12px;border-radius: 4px">Submit</button></div>
+      <div id="scoreText" class="text-3xl">a</div>
+      <div><button id="back" class="text-lg buttons" style="padding: 0px 12px;border-radius: 4px">Back</button></div>
+    </div>
+  </div>
+
+  <div id="white-fade-out" style="
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: white;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+    z-index: 9999;">
+  </div>
+
+  <!-- Main Content -->
+  <div class="absolute top-[56px] bottom-[56px] left-0 right-0" style="margin-bottom: 14px;">
+    <!-- Right Column -->
+    <div class="overflow-y-auto p-6 h-full">
+      <div class="flex flex-col gap-10">
+        <!-- Question (repeat as needed) -->
+        <div class="flex flex-col gap-5">
+          <div id="q1" class="text-center text-xl">
+            What ethical considerations become paramount as researchers explore new frontiers?
+          </div>
+          <div id="options" class="text-base">
+            <div class="text-center" id="choiceA1">A) Ignoring unforeseen consequences</div>
+            <div class="text-center" id="choiceB1">B) Human experimentation, consent, and potential for unforeseen consequences</div>
+            <div class="text-center" id="choiceC1">C) Bypassing moral values</div>
+          </div>
+          <div id="radioButtons1" class="flex justify-evenly gap-5 items-center text-xl radioButtons">
+            <div class="insideRel" id="infoContain1">
+            <!--  <i class="fa-solid fa-circle-info"></i>
+              <div class="infoHelp">some text idk</div> -->
+            </div>
+            <div class="checkContainer" id="container1">
+              <input type="radio" name = "option1" id="radioA1" value="A" class="radioBtn" data-row="1">
+            </div>
+            <label for="radioA1">A</label>
+            <div class="checkContainer" id="container2">
+              <input type="radio" name = "option1" id="radioB1" value="B" class="radioBtn" data-row="1">
+            </div>
+            <label for="radioB1">B</label>
+            <div class="checkContainer" id="container3">
+              <input type="radio" name = "option1" id="radioC1" value="C" class="radioBtn" data-row="1">
+            </div>
+            <label for="radioC1">C</label>
+          </div>
+        </div>
+        <!-- Add more question blocks below as needed -->
+         <div class="flex flex-col gap-5">
+          <div id="q2" class="text-center text-xl">
+            What ethical considerations become paramount as researchers explore new frontiers?
+          </div>
+          <div id="options" class="text-base">
+            <div class="text-center" id="choiceA2">A) Ignoring unforeseen consequences</div>
+            <div class="text-center" id="choiceB2">B) Human experimentation, consent, and potential for unforeseen consequences</div>
+            <div class="text-center" id="choiceC2">C) Bypassing moral values</div>
+          </div>
+          <div id="radioButtons2" class="flex justify-evenly gap-5 items-center text-xl radioButtons">
+            <div class="insideRel" id="infoContain2">
+            <!--  <i class="fa-solid fa-circle-info"></i>
+              <div class="infoHelp">some text idk</div> -->
+            </div>
+            <div class="checkContainer" id="container4">
+              <input type="radio" name = "option2" id="radioA2" value="A" class="radioBtn" data-row="2">
+            </div>
+            <label for="radioA2">A</label>
+            <div class="checkContainer" id="container5">
+              <input type="radio" name = "option2" id="radioB2" value="B" class="radioBtn" data-row="2">
+            </div>
+            <label for="radioB2">B</label>
+            <div class="checkContainer" id="container6">
+              <input type="radio" name = "option2" id="radioC2" value="C" class="radioBtn" data-row="2">
+            </div>
+            <label for="radioC2">C</label>
+          </div>
+        </div>
+        <div class="flex flex-col gap-5">
+          <div id="q3" class="text-center text-xl">
+            What ethical considerations become paramount as researchers explore new frontiers?
+          </div>
+          <div id="options" class="text-base">
+            <div class="text-center" id="choiceA3">A) Ignoring unforeseen consequences</div>
+            <div class="text-center" id="choiceB3">B) Human experimentation, consent, and potential for unforeseen consequences</div>
+            <div class="text-center" id="choiceC3">C) Bypassing moral values</div>
+          </div>
+          <div id="radioButtons3" class="flex justify-evenly gap-5 items-center text-xl radioButtons">
+            <div class="insideRel" id="infoContain3">
+            <!--  <i class="fa-solid fa-circle-info"></i>
+              <div class="infoHelp">some text idk</div> -->
+            </div>
+            <div class="checkContainer" id="container7">
+              <input type="radio" name = "option3" id="radioA3" value="A" class="radioBtn" data-row="3">
+            </div>
+            <label for="radioA3">A</label>
+            <div class="checkContainer" id="container8">
+              <input type="radio" name = "option3" id="radioB3" value="B" class="radioBtn" data-row="3">
+            </div>
+            <label for="radioB3">B</label>
+            <div class="checkContainer" id="container9">
+              <input type="radio" name = "option3" id="radioC3" value="C" class="radioBtn" data-row="3">
+            </div>
+            <label for="radioC3">C</label>
+          </div>
+        </div>
+        <div class="flex flex-col gap-5">
+          <div id="q4" class="text-center text-xl">
+            What ethical considerations become paramount as researchers explore new frontiers?
+          </div>
+          <div id="options" class="text-base">
+            <div class="text-center" id="choiceA4">A) Ignoring unforeseen consequences</div>
+            <div class="text-center" id="choiceB4">B) Human experimentation, consent, and potential for unforeseen consequences</div>
+            <div class="text-center" id="choiceC4">C) Bypassing moral values</div>
+          </div>
+          <div id="radioButtons4" class="flex justify-evenly gap-5 items-center text-xl radioButtons">
+            <div class="insideRel" id="infoContain4">
+            <!--  <i class="fa-solid fa-circle-info"></i>
+              <div class="infoHelp">some text idk</div> -->
+            </div>
+            <div class="checkContainer" id="container10">
+              <input type="radio" name = "option4" id="radioA4" value="A" class="radioBtn" data-row="4">
+            </div>
+            <label for="radioA4">A</label>
+            <div class="checkContainer" id="container11">
+              <input type="radio" name = "option4" id="radioB4" value="B" class="radioBtn" data-row="4">
+            </div>
+            <label for="radioB4">B</label>
+            <div class="checkContainer" id="container12">
+              <input type="radio" name = "option4" id="radioC4" value="C" class="radioBtn" data-row="4">
+            </div>
+            <label for="radioC4">C</label>
+          </div>
+        </div>
+        <div class="flex flex-col gap-5">
+          <div id="q5" class="text-center text-xl">
+            What ethical considerations become paramount as researchers explore new frontiers?
+          </div>
+          <div id="options" class="text-base">
+            <div class="text-center" id="choiceA5">A) Ignoring unforeseen consequences</div>
+            <div class="text-center" id="choiceB5">B) Human experimentation, consent, and potential for unforeseen consequences</div>
+            <div class="text-center" id="choiceC5">C) Bypassing moral values</div>
+          </div>
+          <div id="radioButtons5" class="flex justify-evenly gap-5 items-center text-xl radioButtons">
+            <div class="insideRel" id="infoContain5">
+            <!--  <i class="fa-solid fa-circle-info"></i>
+              <div class="infoHelp">some text idk</div> -->
+            </div>
+            <div class="checkContainer" id="container13">
+              <input type="radio" name = "option5" id="radioA5" value="A" class="radioBtn" data-row="5">
+            </div>
+            <label for="radioA5">A</label>
+            <div class="checkContainer" id="container14">
+              <input type="radio" name = "option5" id="radioB5" value="B" class="radioBtn" data-row="5">
+            </div>
+            <label for="radioB5">B</label>
+            <div class="checkContainer" id="container15">
+              <input type="radio" name = "option5" id="radioC5" value="C" class="radioBtn" data-row="5">
+            </div>
+            <label for="radioC5">C</label>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="renderers/renderer-uoe.js"></script>
+</body>
+</html>

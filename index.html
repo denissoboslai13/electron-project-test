@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>ELITE</title>
+        <style>
+            .divcontainer{
+                display: flex;
+                flex-direction: column
+            }
+
+            .maindiv{
+                height: 140px;
+                padding: 0px 0px 0px 0px;
+                position: relative;
+                display: grid;
+                align-items: center;
+                justify-items: center;
+                grid-template-columns: 1fr 1fr 1fr;
+                transition: padding 0.4s;
+            }
+
+            .maindiv:hover{
+                padding: 50px 0 50px 0;
+                /*background-image: url(/5deaeb33a97005e24ce8ff7f8bcaf420.gif)*/
+
+            }
+
+            .category{
+                margin-left: -275px;
+                font-size: 18px;
+                color: white;
+                background-color: rgba(0,0,0,0.33);
+                padding: 10px 20px;
+                border-radius: 8px;
+                box-shadow: 0px 0px 10px rgba(0,0,0,0.33);
+                transition: margin-left 0.4s, margin-top 0.4s, font-size 0.4s;
+            }
+
+            .maindiv:hover .category,
+            .maindiv:hover .points{
+                margin-top: -100px;
+                font-size: 26px;
+            }
+
+            .points{
+                margin-right: -200px;
+                font-size: 18px;
+                color: white;
+                background-color: rgba(0,0,0,0.33);
+                padding: 10px 20px;
+                border-radius: 8px;
+                box-shadow: 0px 0px 10px rgba(0,0,0,0.33);
+                transition: margin-right 0.4s, margin-top 0.4s, font-size 0.4s;
+            }
+
+            .startbtn{
+                margin-bottom: -100px;
+                opacity: 0;
+                transition: opacity 0.4s;
+            }
+
+            .startbtn button{
+                border: 2px solid white;
+                background-color: rgba(0,0,0,0.33);
+                box-shadow: 0px 0px 8px rgba(0,0,0,0.5);
+                color: white;
+                padding: 10px 40px;
+                font-size: 24px;
+                border-radius: 6px;
+                transition: background-color 0.1s;
+            }
+
+            .maindiv:hover .startbtn{
+                opacity: 1;
+            }
+
+            .startbtn button:hover{
+                cursor: pointer;
+                background-color: rgba(0,0,0,0.2);
+            }
+
+            .startbtn button:active{
+                background-color: rgba(0,0,0,0.5);
+            }
+
+            .div-bg:hover{
+                height: 200px;
+            }
+
+            img{
+                height: 100px;
+            }
+        </style>
+    </head>
+    <body style="margin: 0; font-family: Arial; background-color: rgb(88, 88, 88);">
+        <div class="divcontainer">
+            <div class="maindiv" style="background-color: rgb(100, 170, 220);
+            box-shadow: inset 0px 0px 60px rgba(173, 216, 255, 1);">
+                <div class="category">Reading</div>
+                <div class="startbtn">
+                    <button id="readingBtn">Start</button>
+                </div>
+                <div class="points" id="readingPoints">5</div>
+            </div>
+            <div class="maindiv" style="background-color: rgb(220, 110, 90);
+            box-shadow: inset 0px 0px 60px rgba(255, 180, 150, 1);">
+                <div class="category">Speaking</div>
+                <div class="startbtn">
+                    <button id="speakingBtn">Start</button>
+                </div>
+                <div class="points" id="speakingPoints">5</div>
+            </div>
+            <div class="maindiv" style="background-color: rgb(100, 200, 120);
+            box-shadow: inset 0px 0px 60px rgba(180, 255, 180, 1);">
+                <div class="category">Listening</div>
+                <div class="startbtn">
+                    <button id="listeningBtn">Start</button>
+                </div>
+                <div class="points" id="listeningPoints">5</div>
+            </div>
+            <div class="maindiv" style="background-color: rgb(200, 200, 130);
+            box-shadow: inset 0px 0px 60px rgba(255, 255, 210, 1);">
+                <div class="category">Writing</div>
+                <div class="startbtn">
+                    <button id="writingBtn">Start</button>
+                </div>
+                <div class="points" id="writingPoints">5</div>
+            </div>
+            <div class="maindiv" style="background-color: rgb(180, 180, 220);
+            box-shadow: inset 0px 0px 60px rgba(240, 240, 255, 1);">
+                <div class="category">Use of English</div>
+                <div class="startbtn">
+                    <button id="uoeBtn">Start</button>
+                </div>
+                <div class="points" id="uoePoints">5</div>
+            </div>
+        </div>
+    
+        <div id="white-fade-out" style="
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: white;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.5s ease;
+            z-index: 9999;">
+        </div>
+    <script src="renderers/renderer-main.js"></script>
+    </body>
+</html>

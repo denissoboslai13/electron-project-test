@@ -1,0 +1,77 @@
+.radioBtn{
+    width: 20px;
+    height: 20px;
+    font-size: 26px;
+}
+
+label{
+    font-size: 28px;
+    margin-left: -230px;
+}
+
+.header{
+    position: fixed;
+    top: 0px;
+    left: 0;
+    right: 0;
+    background-color: black;
+    color: white;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+    height: 50px;
+}
+
+.playButton{
+    font-size: 18px;
+}
+
+.options{
+    margin-top: 16px;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    row-gap: 80px;
+    font-size: 22px;
+}
+
+.question1, .question2, .question3, .question4, .question5{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.options1, .options2, .options3, .options4, .options5{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.options{
+    padding-bottom: 80px;
+    padding-top: 80px;
+}
+
+.bottom{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: black;
+    color: white;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 50px;
+    font-size: 22px;
+}
+
+.bottom button{
+    font-size: 18px;
+}

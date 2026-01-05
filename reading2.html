@@ -1,0 +1,72 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<style>
+#div1, #div2, #div3, #div4, #div5 {
+  width: 350px;
+  height: 70px;
+  padding: 10px;
+  border: 1px solid #aaaaaa;
+}
+</style>
+<script>
+function dragstartHandler(ev) {
+  ev.dataTransfer.setData("text", ev.target.id);
+}
+
+function dragoverHandler(ev) {
+  ev.preventDefault();
+}
+
+function dropHandler(ev) {
+  ev.preventDefault();
+  const data = ev.dataTransfer.getData("text");
+  ev.target.appendChild(document.getElementById(data));
+}
+</script>
+</head>
+<body>
+
+<h1>Drag and Drop API</h1>
+
+<p>Drag the W3Schools image into the rectangle:</p>
+<div style="display: flex; gap: 40px; width: 100%; justify-content: space-around">
+  <div style="display: flex; gap: 20px; justify-content: space-evenly; flex-direction: column;">
+    <div id="img1" draggable="true" ondragstart="dragstartHandler(event)" width="336px" height="69px" style="background-color: green;">
+    <p>
+      neviem kamo
+    </p>
+    </div>
+    <div id="img2" draggable="true" ondragstart="dragstartHandler(event)" width="336px" height="69px" style="background-color: red;">
+      <p>
+        neviem kamo
+      </p>
+    </div>
+    <div id="img3" draggable="true" ondragstart="dragstartHandler(event)" width="336px" height="69px" style="background-color: blue;">
+      <p>
+        neviem kamo
+      </p>
+    </div>
+    <div id="img4" draggable="true" ondragstart="dragstartHandler(event)" width="336px" height="69px" style="background-color: purple;">
+      <p>
+        neviem kamo
+      </p>
+    </div>
+    <div id="img5" draggable="true" ondragstart="dragstartHandler(event)" width="336px" height="69px" style="background-color: yellow;">
+      <p>
+        neviem kamo
+      </p>
+    </div>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 20px; justify-content: space-evenly;">
+    <div id="div1" ondrop="dropHandler(event)"   ondragover="dragoverHandler(event)"></div>
+    <div id="div2" ondrop="dropHandler(event)"   ondragover="dragoverHandler(event)"></div>
+    <div id="div3" ondrop="dropHandler(event)"   ondragover="dragoverHandler(event)"></div>
+    <div id="div4" ondrop="dropHandler(event)"   ondragover="dragoverHandler(event)"></div>
+    <div id="div5" ondrop="dropHandler(event)"   ondragover="dragoverHandler(event)"></div>
+  </div>
+</div>
+
+</body>
+</html>
+
