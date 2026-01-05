@@ -1,0 +1,1 @@
+kinda vibe coded this, was made way before i started learning how to properly code in js and the like. Wont be continued, rather remade for a school/ extracurricular project. Made in electron obv. Based on my python project ELITE.
